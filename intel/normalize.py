@@ -54,7 +54,9 @@ def extract_capacity(text: str) -> tuple[int | None, str]:
     for pat, cls in CAPACITY_PATTERNS:
         m = re.search(pat, t)
         if m:
-            digits = int(re.sub(r"\D", "", m.group(1)))
+            raw = m.group(1) if m.lastindex else m.group(0)
+            cleaned = re.sub(r"\D", "", raw)
+            digits = int(cleaned) if cleaned else int(cls)
             num = CAPACITY_VALUES.get(digits, digits)
             return num, m.group(0)[:60]
     return None, ""

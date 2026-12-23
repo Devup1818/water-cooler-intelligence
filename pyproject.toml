@@ -1,0 +1,18 @@
+[project]
+name = "water-cooler-intelligence"
+version = "0.1.0"
+description = "Open-source government procurement intelligence, IS 1475:2001 rate benchmarking, and tender tracking tools for India's GeM & state portals"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Devesh Upadhyay" }]
+keywords = ["procurement", "gem", "india", "tender-intelligence", "benchmarking", "msme"]
+
+[project.urls]
+Homepage = "https://github.com/Devup1818/water-cooler-intelligence"
+Repository = "https://github.com/Devup1818/water-cooler-intelligence"
+Issues = "https://github.com/Devup1818/water-cooler-intelligence/issues"
+
+[tool.pytest.ini_options]
+pythonpath = ["intel"]
+testpaths = ["tests"]
